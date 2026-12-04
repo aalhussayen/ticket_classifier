@@ -1,0 +1,12 @@
+[project]
+name = "ticket-classifier"
+version = "0.1.0"
+description = "Support ticket ingestion and LLM classification service"
+readme = "README.md"
+authors = [
+    { name = "aalhussayen", email = "a.alhussayen1@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.14.4",
+]
