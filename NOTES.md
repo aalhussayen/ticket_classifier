@@ -13,6 +13,8 @@
 - Idempotency: id is the PRIMARY KEY; a duplicate id must not create a row
   or re-run classification.
 - Extra columns: `attempts` and `last_error` so failures are explainable.
+- Max summary length: limited to 300 characters only.
+- Strict matching: no case normalisation.
 
 ## Still open
 - Duplicate id reply: 200 with existing ticket, or 409?
