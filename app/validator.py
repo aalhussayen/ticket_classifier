@@ -47,3 +47,4 @@ def validate(raw_text):
         "summary": summary.strip()
     }
     return result, None
+
